@@ -2,7 +2,8 @@
 
 - Only the website lives here. The game has its own private repository, in the folder `sailing-game` next to this one. Its `AGENTS.md` points back here.
 - Everything in this folder becomes public, its history too: no private data, no postal address, no email address but artofwindgame@gmail.com, no code or notes of the game.
-- Plain HTML and CSS, no build step. GitHub Pages serves it at artofwind.com.
+- Plain HTML and CSS, no build step. GitHub Pages serves `main` at artofwind.com, a minute after every push. The file `CNAME` holds the domain: never delete it.
+- The domain is at Porkbun: four A records to GitHub (185.199.108.153 to 185.199.111.153) and `www` as CNAME to `doruktaneli.github.io`. The MX and TXT records there are for email forwarding.
 - Builds of the game never go into git. They go into this repository's GitHub Releases, always under the same file names, so `releases/latest/download/<file>` keeps working.
 - Ask before anything goes online: creating the public repository, pushing, releases, domain settings.
 - Pictures come from the game itself, compressed for the web, without readable real names or logos.
