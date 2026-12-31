@@ -23,7 +23,7 @@ The user decides about every one. Building and testing is described in the game'
 
 1. Bring `index.html` up to date with the list above. Look at it at desktop and phone width.
 2. Make the release as a draft, which only the owner can see: `gh release create v0.2 --draft --title "Art of Wind 0.2" --notes "..." ArtOfWind-Windows.zip ArtOfWind-macOS.zip ArtOfWind.apk`. The text says what is new for players and ends with the commit of the game that it was built from.
-3. Download the files from the draft on a Windows PC, a Mac and an Android phone, and follow the steps of the page as a stranger would.
+3. Download the files from the draft on a Windows PC, a Mac and an Android phone, and follow the steps of the page as a stranger would. The GitHub app on a phone calls a draft empty: paste the link of the file (`gh release view v0.2 --json assets`) into a browser that is logged in to GitHub.
 4. After the user's OK: `gh release edit v0.2 --draft=false --latest`, push the page, and see that all three links work: `curl -sIL -o /dev/null -w "%{http_code}" https://github.com/DorukTaneli/artofwind-website/releases/latest/download/ArtOfWind.apk`.
 
 **Only one platform has changed:** no new release, or the other two links break. Replace that one file in the newest release, `gh release upload v0.2 ArtOfWind.apk --clobber`, and add its commit to the text. Its link is dead while it uploads.
