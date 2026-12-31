@@ -2,6 +2,16 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>
+/* Whoever's browser prefers Turkish to English goes to tr/. A language chosen with the link at the top is kept and wins.
+   Only this page does it; whoever comes from tr/ wants English. */
+(function () {
+	var lang;
+	try { lang = localStorage.getItem("lang") } catch (e) {}
+	lang = lang || (navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().split("-")[0] }).filter(function (l) { return l == "tr" || l == "en" })[0];
+	if (lang == "tr" && document.referrer.indexOf(location.origin + "/tr/") != 0) location.replace("tr/" + location.search + location.hash);
+})();
+</script>
 <title>Art of Wind, a free sailing game</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="A free sailing game in the bay of Ilıca, Turkey, at true scale. For Windows, Mac and Android.">
@@ -9,10 +19,15 @@
 <meta property="og:title" content="Art of Wind">
 <meta property="og:description" content="A free sailing game in the bay of Ilıca, Turkey, at true scale.">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="tr_TR">
 <meta property="og:url" content="https://artofwind.com/">
 <meta property="og:image" content="https://artofwind.com/img/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://artofwind.com/">
+<link rel="alternate" hreflang="en" href="https://artofwind.com/">
+<link rel="alternate" hreflang="tr" href="https://artofwind.com/tr/">
+<link rel="alternate" hreflang="x-default" href="https://artofwind.com/">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/Newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
@@ -20,6 +35,7 @@
 <body>
 
 <header class="hero shade">
+	<a class="lang" href="tr/" lang="tr" hreflang="tr" onclick="try { localStorage.setItem('lang', 'tr') } catch (e) {}">Türkçe</a>
 	<picture>
 		<source media="(max-aspect-ratio: 4/5)" type="image/avif" srcset="img/hero-tall.avif">
 		<source type="image/avif" srcset="img/hero-1600.avif 1600w, img/hero-2880.avif 2880w" sizes="100vw">

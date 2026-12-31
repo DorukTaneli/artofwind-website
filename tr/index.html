@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Art of Wind, ücretsiz bir yelken oyunu</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Çeşme’de, gerçek ölçekteki Ilıca koyunda, ücretsiz bir yelken oyunu. Windows, Mac ve Android için.">
+<meta name="theme-color" content="#2f77c4">
+<meta property="og:title" content="Art of Wind">
+<meta property="og:description" content="Çeşme’de, gerçek ölçekteki Ilıca koyunda, ücretsiz bir yelken oyunu.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:url" content="https://artofwind.com/tr/">
+<meta property="og:image" content="https://artofwind.com/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://artofwind.com/tr/">
+<link rel="alternate" hreflang="en" href="https://artofwind.com/">
+<link rel="alternate" hreflang="tr" href="https://artofwind.com/tr/">
+<link rel="alternate" hreflang="x-default" href="https://artofwind.com/">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/Newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="hero shade">
+	<a class="lang" href="../" lang="en" hreflang="en" onclick="try { localStorage.setItem('lang', 'en') } catch (e) {}">English</a>
+	<picture>
+		<source media="(max-aspect-ratio: 4/5)" type="image/avif" srcset="../img/hero-tall.avif">
+		<source type="image/avif" srcset="../img/hero-1600.avif 1600w, ../img/hero-2880.avif 2880w" sizes="100vw">
+		<img src="../img/hero.webp" width="1600" height="900" alt="Turkuaz suda beyaz bir teknede iki yelkenci, arkalarında Ilıca kıyısı ve rüzgâr türbinleri" fetchpriority="high">
+	</picture>
+	<div class="name">
+		<h1>Art of Wind</h1>
+		<p>Çeşme’de, gerçek ölçekteki Ilıca koyunda, ücretsiz bir yelken oyunu.</p>
+	</div>
+	<div class="get">
+		<a class="button" href="https://github.com/DorukTaneli/artofwind-website/releases/latest/download/ArtOfWind-Windows.zip">Windows için indir <small>850 MB</small></a>
+		<a href="https://github.com/DorukTaneli/artofwind-website/releases/latest/download/ArtOfWind-macOS.zip">Mac için indir</a>
+		<a href="https://github.com/DorukTaneli/artofwind-website/releases/latest/download/ArtOfWind.apk">Android için indir</a>
+		<a href="#install">Nasıl kurulur?</a>
+	</div>
+</header>
+
+<main>
+<div class="pair">
+	<figure class="shade" style="--c:#2b7f92">
+		<picture>
+			<source type="image/avif" srcset="../img/small.avif">
+			<img src="../img/small.webp" width="1080" height="1350" loading="lazy" alt="Oyunun en küçük teknesi olan Optimist’te bir çocuk">
+		</picture>
+		<figcaption>Küçük başla…</figcaption>
+	</figure>
+	<figure class="shade" style="--c:#2a62ae">
+		<picture>
+			<source type="image/avif" srcset="../img/fly.avif">
+			<img src="../img/fly.webp" width="1080" height="1350" loading="lazy" alt="Foil üstünde bir rüzgâr sörfçüsü, tahtası suyun epey üstünde">
+		</picture>
+		<figcaption>…sonra uç</figcaption>
+	</figure>
+</div>
+
+<figure class="wide shade" style="--c:#3f9c9f">
+	<picture>
+		<source media="(max-width: 700px)" type="image/avif" srcset="../img/surf-tall.avif">
+		<source type="image/avif" srcset="../img/surf-1600.avif 1600w, ../img/surf-2880.avif 2880w" sizes="100vw">
+		<img src="../img/surf.webp" width="1600" height="900" loading="lazy" alt="Alaçatı’nın sığ turkuaz suyunda kayan bir rüzgâr sörfçüsü">
+	</picture>
+	<figcaption>Alaçatı’da sörf yap</figcaption>
+</figure>
+
+<div class="pair race">
+	<figure class="shade" style="--c:#3d5c86">
+		<picture>
+			<source type="image/avif" srcset="../img/race.avif">
+			<img src="../img/race.webp" width="1600" height="1500" loading="lazy" alt="Alçalan akşam güneşinde yan yana dizilmiş Optimistler">
+		</picture>
+		<figcaption>Arkadaşlarınla yarış</figcaption>
+	</figure>
+	<figure class="shade sky" style="--c:#466a94">
+		<picture>
+			<source type="image/avif" srcset="../img/caught.avif">
+			<img src="../img/caught.webp" width="1080" height="1350" loading="lazy" alt="Motorbottaki hakem düdük çalıyor, elinde sarı bayrak">
+		</picture>
+		<figcaption>Azıcık hile yap…<br>ama yakalanma</figcaption>
+	</figure>
+</div>
+
+<figure class="wide right" style="--c:#18253f">
+	<picture>
+		<source media="(max-width: 700px)" type="image/avif" srcset="../img/dark-tall.avif">
+		<source type="image/avif" srcset="../img/dark-1600.avif 1600w, ../img/dark-2560.avif 2560w" sizes="100vw">
+		<img src="../img/dark.webp" width="1600" height="900" loading="lazy" alt="Ay ışığında bir yat, arkasında kıyının ışıkları">
+	</picture>
+	<figcaption>Hava kararınca da…</figcaption>
+</figure>
+
+<figure class="wide" style="--c:#101a30">
+	<picture>
+		<source media="(max-width: 700px)" type="image/avif" srcset="../img/pirates-tall.avif">
+		<source type="image/avif" srcset="../img/pirates-1600.avif 1600w, ../img/pirates-2560.avif 2560w" sizes="100vw">
+		<img src="../img/pirates.webp" width="1600" height="900" loading="lazy" alt="Yeşil yeşil parlayan bir hayalet gemi, gece vakti toplarını ateşliyor">
+	</picture>
+	<figcaption>…korsanlar gelir</figcaption>
+</figure>
+
+<section class="install" id="install">
+	<h2>Nasıl kurulur?</h2>
+	<div class="ways">
+		<div>
+			<h3>Windows</h3>
+			<p>Windows 10 ya da 11, 8 GB bellek ve 3 GB’lık bir ekran kartı gerekir.</p>
+			<ol>
+				<li>Zip dosyasını indir, sağ tıkla ve <b>Tümünü Ayıkla</b>’yı seç.</li>
+				<li>Yeni klasördeki <b>ArtOfWind.exe</b> dosyasını aç.</li>
+				<li>Oyun imzalı olmadığı için <b>Windows kişisel bilgisayarınızı korudu</b> yazısı çıkar. Önce <b>Ek bilgi</b>’yi, sonra <b>Yine de çalıştır</b>’ı seç.</li>
+			</ol>
+			<p>İlk açılış bir dakika sürebilir, sonrakiler yaklaşık on saniye.</p>
+			<a class="button" href="https://github.com/DorukTaneli/artofwind-website/releases/latest/download/ArtOfWind-Windows.zip">Windows için indir <small>850 MB</small></a>
+			<details>
+				<summary>“Yine de çalıştır” çıkmıyor</summary>
+				<p>Demek ki Akıllı Uygulama Denetimi açık. Tek bir program için istisna yapamıyor; oyun ancak onu Windows Güvenliği’nden, bütün programlar için kapatırsan çalışır.</p>
+			</details>
+		</div>
+		<div>
+			<h3>Mac</h3>
+			<p>Apple çipli bir Mac, macOS 13 ya da daha yenisi ve 8 GB bellek gerekir. MacBook Air M2’de denendi.</p>
+			<ol>
+				<li>Zip dosyasını indir, aç ve <b>Art of Wind</b>’i Uygulamalar klasörüne taşı.</li>
+				<li>Oyunu aç. Apple’a kayıtlı olmadığı için Mac onu <b>doğrulayamadığını</b> söyler. <b>Bitti</b>’yi seç.</li>
+				<li>Bir saat içinde Sistem Ayarları’nı, orada da <b>Gizlilik ve Güvenlik</b> bölümünü aç. Aşağı kaydır, <b>Yine de Aç</b>’ı seç ve parolanı gir.</li>
+			</ol>
+			<p>İlk açılış yaklaşık bir buçuk dakika sürer, sonrakiler on saniye kadar.</p>
+			<a class="button" href="https://github.com/DorukTaneli/artofwind-website/releases/latest/download/ArtOfWind-macOS.zip">Mac için indir <small>860 MB</small></a>
+			<details>
+				<summary>Benim Mac’im Intel işlemcili</summary>
+				<p>Oyun onun için de hazır, macOS 12’den itibaren, ama henüz deneyen olmadı. Denersen nasıl gittiğini bana yazar mısın?</p>
+			</details>
+		</div>
+		<div>
+			<h3>Android</h3>
+			<p>Galaxy S25+ telefonda ve 2019 model Galaxy Tab S5e tablette denendi. Oyun, cihazına uygun görüntü kalitesini kendi seçer.</p>
+			<ol>
+				<li>Uygulamayı telefona ya da tablete indir ve dosyayı aç.</li>
+				<li>Android, tarayıcının uygulama yükleyip yükleyemeyeceğini sorar. Ayarlardan izin ver, sonra geri dön.</li>
+				<li>Play Protect uygulamayı taramak isterse izin ver. Sonra <b>Yükle</b>’yi seç.</li>
+			</ol>
+			<p>Samsung’larda yükleme sırasında <b>Otomatik Engelleyici</b> kapalı olmalı. Ayarlarda, Güvenlik ve gizlilik altında bulursun.</p>
+			<a class="button" href="https://github.com/DorukTaneli/artofwind-website/releases/latest/download/ArtOfWind.apk">Android için indir <small>970 MB</small></a>
+			<details>
+				<summary>Android uygulamayı yüklemiyor</summary>
+				<p>Google, yapımcısı Google’a kaydolmamış uygulamaları engellemeye başlıyor, 2027’den itibaren bütün ülkelerde. Geliştirici seçeneklerinden böyle uygulamalara yine de izin verebilirsin, hepsi için bir kez yeter. Bunun için cihazı yeniden başlatmak ve bir gün beklemek gerekiyor. <a href="https://developer.android.com/developer-verification/guides/faq?hl=tr">Adımları Google anlatıyor</a>.</p>
+			</details>
+		</div>
+	</div>
+</section>
+</main>
+
+<footer>
+	<figure class="dawn">
+		<picture>
+			<source media="(max-width: 700px)" type="image/avif" srcset="../img/dawn-tall.avif">
+			<source type="image/avif" srcset="../img/dawn-1600.avif 1600w, ../img/dawn-2880.avif 2880w" sizes="100vw">
+			<img src="../img/dawn.webp" width="1600" height="900" loading="lazy" alt="Gün ağarıyor: durgun suda küçük bir yelken, biraz ötesinde bir korsan gemisi">
+		</picture>
+		<figcaption>Bir yelken oyunu. Genelde.</figcaption>
+	</figure>
+	<div class="end">
+		<p class="by">Yapan: Doruk Taneli</p>
+		<p><a href="mailto:artofwindgame@gmail.com">artofwindgame@gmail.com</a></p>
+		<div class="credits">
+			<h2>Koy, açık verilerle kuruldu</h2>
+			<p>Kaynaklar ve lisanslar özgün dillerinde verilmiştir.</p>
+			<ul lang="en">
+				<li>Land and town: © OpenStreetMap contributors, <a href="https://www.openstreetmap.org/copyright">openstreetmap.org/copyright</a>, available under the <a href="https://opendatacommons.org/licenses/odbl/">Open Database License</a>. Buildings also from the Overture Maps Foundation, ODbL.</li>
+				<li>Heights: produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.</li>
+				<li>Colours of land and sea floor: contains modified Copernicus Sentinel data 2024–2026.</li>
+				<li>Land cover: © ESA WorldCover project / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
+				<li>Depths, adapted: This data product was created by EMODnet (<a href="https://emodnet.ec.europa.eu/en/">emodnet.ec.europa.eu/en</a>), and is owned by the EU and licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0) license.</li>
+				<li>Night sky: Yale Bright Star Catalogue; <a href="https://svs.gsfc.nasa.gov/4851">Deep Star Maps 2020</a>, NASA/Goddard Space Flight Center Scientific Visualization Studio, Gaia DR2: ESA/Gaia/DPAC; <a href="https://svs.gsfc.nasa.gov/4720">CGI Moon Kit</a>, NASA’s Scientific Visualization Studio.</li>
+				<li>Typefaces: Newsreader and IBM Plex Sans Condensed, <a href="https://openfontlicense.org">SIL Open Font License</a>. Made with <a href="https://godotengine.org">Godot Engine</a>.</li>
+			</ul>
+			<p>Sesleri ve emeği geçenleri de içeren tam liste oyunda.</p>
+		</div>
+	</div>
+</footer>
+
+</body>
+</html>
