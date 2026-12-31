@@ -1,0 +1,103 @@
+@font-face { font-family: Newsreader; src: url(fonts/Newsreader.woff2) format("woff2"); font-weight: 300 600; font-display: swap }
+@font-face { font-family: Newsreader; src: url(fonts/Newsreader-Italic.woff2) format("woff2"); font-weight: 400; font-style: italic; font-display: swap }
+@font-face { font-family: "IBM Plex Sans Condensed"; src: url(fonts/IBMPlexSansCondensed-Regular.woff2) format("woff2"); font-weight: 400; font-display: swap }
+@font-face { font-family: "IBM Plex Sans Condensed"; src: url(fonts/IBMPlexSansCondensed-Medium.woff2) format("woff2"); font-weight: 500 700; font-display: swap }
+
+/* The page is one day in the bay: afternoon at the top, evening, night, and first light at the end.
+   --dawn and --sea are the top and bottom edge of the last picture, which goes on above and below it. */
+:root {
+	color-scheme: only light;
+	--foam: #f8f6ef;
+	--deep: #04111a;
+	--coral: #f0603f;
+	--dawn: #a5b3cf;
+	--sea: #485675;
+	--side: clamp(20px, 5.5vw, 104px);
+}
+* { box-sizing: border-box; margin: 0; min-width: 0 }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100% }
+body { background: var(--sea); color: var(--deep); font: 400 18px/1.5 "IBM Plex Sans Condensed", "Arial Narrow", sans-serif }
+img { display: block; width: 100%; height: 100%; object-fit: cover }
+a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px }
+a:hover { text-decoration-thickness: 2px }
+:focus-visible { outline: 3px solid var(--foam); outline-offset: 4px; border-radius: 2px }
+
+/* a picture with words on it; the shade multiplies, like a graduated filter before the lens */
+.hero, figure { position: relative; overflow: hidden; background: var(--c, #2f77c4); color: var(--foam); isolation: isolate }
+picture { display: block; height: 100% }
+.shade::after { content: ""; position: absolute; inset: 0; mix-blend-mode: multiply; pointer-events: none; background: linear-gradient(to top, rgb(26 60 84 / .62), transparent 38%) }
+figcaption { position: absolute; z-index: 1; left: var(--side); right: var(--side); bottom: clamp(24px, 4.6vw, 76px); font: 400 clamp(36px, 4.6vw, 80px)/1.08 Newsreader, Georgia, serif; letter-spacing: -.01em; text-wrap: balance }
+
+.hero { height: 100vh; height: 100svh; min-height: 580px }
+.hero::after { background: radial-gradient(120% 90% at 0 0, rgb(26 52 104 / .42), transparent 62%), linear-gradient(to top, rgb(20 60 84 / .42), transparent 30%) }
+.name, .get { position: absolute; z-index: 1; left: var(--side); right: var(--side) }
+.name { top: clamp(48px, 13svh, 150px) }
+h1 { font: 400 clamp(68px, 10.4vw, 190px)/.92 Newsreader, Georgia, serif; letter-spacing: -.025em; margin-left: -.03em }
+.name p { font-size: clamp(20px, 1.9vw, 30px); line-height: 1.35; margin-top: .9em; max-width: 24em; text-wrap: balance }
+.get { bottom: clamp(32px, 7svh, 72px); display: flex; flex-wrap: wrap; align-items: center; gap: 14px 32px }
+.button { display: inline-flex; align-items: baseline; gap: .6em; padding: .72em 1.25em .78em; background: var(--coral); color: var(--deep); font-size: 21px; font-weight: 500; line-height: 1.2; text-decoration: none; border-radius: 4px; transition: background-color .15s }
+.button:hover { background: #ff7a58 }
+.button small { font-size: 16px; font-weight: 400; white-space: nowrap }
+
+.pair { display: grid; grid-template-columns: 1fr 1fr }
+.pair figure { height: min(60vw, 100vh) }
+.race { grid-template-columns: 58fr 42fr }
+.race figure { height: min(52vw, 100vh) }
+.wide { aspect-ratio: 16 / 9; max-height: 100vh; width: 100% }
+.right figcaption { text-align: right }
+.sky figcaption { top: clamp(24px, 3.6vw, 60px); bottom: auto; right: 12px; font-size: clamp(36px, 3.8vw, 66px) }
+.sky::after { background: linear-gradient(rgb(30 62 108 / .5), transparent 42%) }
+
+.install { background: var(--dawn); padding: clamp(64px, 9vw, 150px) var(--side) clamp(24px, 4vw, 60px) }
+.install h2 { font: 400 clamp(40px, 5.4vw, 92px)/1 Newsreader, Georgia, serif; letter-spacing: -.02em }
+.ways { display: grid; gap: clamp(56px, 8vw, 72px); margin-top: clamp(32px, 4vw, 64px) }
+@media (min-width: 1100px) {   /* three columns whose steps and buttons stand on the same lines */
+	.ways { grid-template: repeat(6, auto) / repeat(3, 1fr); gap: 0 clamp(40px, 5vw, 96px); max-width: 1640px }
+	.ways .button { font-size: clamp(18px, 1.46vw, 21px); padding-inline: .95em; white-space: nowrap }
+	.ways > div { display: grid; grid-row: span 6; grid-template-rows: subgrid; justify-items: start; align-items: start }
+}
+h3 { font: 400 clamp(27px, 2.3vw, 36px)/1.15 Newsreader, Georgia, serif; margin-bottom: .5em }
+.ways p, .ways li { max-width: 32em; text-wrap: pretty }
+ol { padding: 0; margin: 1.3em 0; list-style: none; counter-reset: n }
+li { position: relative }
+ol li { counter-increment: n; padding-left: 2.1em; margin-top: .7em }
+ol li::before { content: counter(n); position: absolute; left: 0; top: -.14em; font: 400 1.5em/1.2 Newsreader, Georgia, serif }
+b { font-weight: 500 }
+.ways .button { margin: 1.5em 0 1.1em }
+summary { cursor: pointer; width: fit-content; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; padding: .3em 0 }
+details p { margin-top: .4em }
+.install :focus-visible { outline-color: var(--deep) }
+
+footer { color: var(--foam) }
+.dawn { aspect-ratio: 16 / 9; width: 100%; background: linear-gradient(var(--dawn), var(--sea)) }
+.dawn::before, .dawn::after { content: ""; position: absolute; left: 0; right: 0; height: 16%; pointer-events: none }
+.dawn::before { top: 0; background: linear-gradient(var(--dawn), transparent) }
+.dawn::after { bottom: 0; background: linear-gradient(to top, var(--sea), transparent) }
+.dawn figcaption { font-style: italic; color: var(--deep); top: 14%; bottom: auto; text-align: center; font-size: clamp(32px, 3.6vw, 62px) }
+.end { padding: clamp(20px, 3vw, 48px) var(--side) clamp(48px, 5vw, 80px); display: grid; grid-template-columns: 1fr 2fr; column-gap: clamp(40px, 7vw, 120px); align-items: start }
+.by { font: 400 clamp(25px, 2.1vw, 33px)/1.2 Newsreader, Georgia, serif }
+.end > p { grid-column: 1 }
+.end > p + p { margin-top: .7em }
+.credits { grid-column: 2; grid-row: 1 / 9; font-size: 15px; line-height: 1.5; color: #e6e7ee }
+.credits h2 { font: 500 15px/1.5 "IBM Plex Sans Condensed", sans-serif }
+.credits ul { list-style: none; padding: 0; margin: .5em 0 }
+.credits li { margin-top: .5em; max-width: 56em; overflow-wrap: anywhere }
+
+@media (max-width: 700px) {
+	body { font-size: 17px }
+	.pair, .race { grid-template-columns: 1fr }
+	.pair figure, .race figure, .wide { height: auto; aspect-ratio: 4 / 5; max-height: none }
+	.race figure:first-child { aspect-ratio: 1 }
+	.dawn { aspect-ratio: 4 / 5 }
+	.end { grid-template-columns: 1fr }
+	.credits { grid-column: 1; grid-row: auto; margin-top: 40px }
+	.right figcaption { text-align: left }
+	.hero::after { background: linear-gradient(rgb(26 52 104 / .5), transparent 38%), linear-gradient(to top, rgb(20 60 84 / .5), transparent 34%) }
+	h1 { font-size: 17.4vw }
+	.button { padding-inline: 1em; font-size: min(21px, 5.4vw) }
+	.name { top: 9svh }
+	.get { gap: 12px 26px }
+	.get .button { width: 100%; justify-content: center }
+	.get a:not(.button) { padding: 6px 0 }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } }

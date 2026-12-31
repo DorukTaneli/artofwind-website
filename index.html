@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Art of Wind, a free sailing game</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A free sailing game in the bay of Ilıca, Turkey, at true scale. For Windows, Mac and Android.">
+<meta name="theme-color" content="#2f77c4">
+<meta property="og:title" content="Art of Wind">
+<meta property="og:description" content="A free sailing game in the bay of Ilıca, Turkey, at true scale.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://artofwind.com/">
+<meta property="og:image" content="https://artofwind.com/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://artofwind.com/">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/Newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero shade">
+	<picture>
+		<source media="(max-aspect-ratio: 4/5)" type="image/avif" srcset="img/hero-tall.avif">
+		<source type="image/avif" srcset="img/hero-1600.avif 1600w, img/hero-2880.avif 2880w" sizes="100vw">
+		<img src="img/hero.webp" width="1600" height="900" alt="Two sailors in a white dinghy on turquoise water, with the coast of Ilıca and its wind turbines behind them" fetchpriority="high">
+	</picture>
+	<div class="name">
+		<h1>Art of Wind</h1>
+		<p>A free sailing game in the bay of Ilıca, Turkey, at true scale.</p>
+	</div>
+	<div class="get">
+		<a class="button" href="https://github.com/DorukTaneli/artofwind-website/releases/latest/download/ArtOfWind-Windows.zip">Download for Windows <small>850 MB</small></a>
+		<a href="https://github.com/DorukTaneli/artofwind-website/releases/latest/download/ArtOfWind-macOS.zip">Download for Mac</a>
+		<a href="https://github.com/DorukTaneli/artofwind-website/releases/latest/download/ArtOfWind.apk">Download for Android</a>
+		<a href="#install">How to install</a>
+	</div>
+</header>
+
+<main>
+<div class="pair">
+	<figure class="shade" style="--c:#2b7f92">
+		<picture>
+			<source type="image/avif" srcset="img/small.avif">
+			<img src="img/small.webp" width="1080" height="1350" loading="lazy" alt="A child in an Optimist, the smallest boat of the game">
+		</picture>
+		<figcaption>Start small&nbsp;…</figcaption>
+	</figure>
+	<figure class="shade" style="--c:#2a62ae">
+		<picture>
+			<source type="image/avif" srcset="img/fly.avif">
+			<img src="img/fly.webp" width="1080" height="1350" loading="lazy" alt="A windsurfer on a foil, the board high above the water">
+		</picture>
+		<figcaption>…&nbsp;and fly</figcaption>
+	</figure>
+</div>
+
+<figure class="wide shade" style="--c:#3f9c9f">
+	<picture>
+		<source media="(max-width: 700px)" type="image/avif" srcset="img/surf-tall.avif">
+		<source type="image/avif" srcset="img/surf-1600.avif 1600w, img/surf-2880.avif 2880w" sizes="100vw">
+		<img src="img/surf.webp" width="1600" height="900" loading="lazy" alt="A windsurfer planing over the shallow turquoise water of Alaçatı">
+	</picture>
+	<figcaption>Surf Alaçatı</figcaption>
+</figure>
+
+<div class="pair race">
+	<figure class="shade" style="--c:#3d5c86">
+		<picture>
+			<source type="image/avif" srcset="img/race.avif">
+			<img src="img/race.webp" width="1600" height="1500" loading="lazy" alt="A row of Optimists side by side in low evening sun">
+		</picture>
+		<figcaption>Race your friends</figcaption>
+	</figure>
+	<figure class="shade sky" style="--c:#466a94">
+		<picture>
+			<source type="image/avif" srcset="img/caught.avif">
+			<img src="img/caught.webp" width="1080" height="1350" loading="lazy" alt="An umpire in a motor boat blows a whistle and holds up a yellow flag">
+		</picture>
+		<figcaption>Cheat a little&nbsp;…<br>do not get caught</figcaption>
+	</figure>
+</div>
+
+<figure class="wide right" style="--c:#18253f">
+	<picture>
+		<source media="(max-width: 700px)" type="image/avif" srcset="img/dark-tall.avif">
+		<source type="image/avif" srcset="img/dark-1600.avif 1600w, img/dark-2560.avif 2560w" sizes="100vw">
+		<img src="img/dark.webp" width="1600" height="900" loading="lazy" alt="A yacht under the moon, with the lights of the coast behind it">
+	</picture>
+	<figcaption>And after dark&nbsp;…</figcaption>
+</figure>
+
+<figure class="wide" style="--c:#101a30">
+	<picture>
+		<source media="(max-width: 700px)" type="image/avif" srcset="img/pirates-tall.avif">
+		<source type="image/avif" srcset="img/pirates-1600.avif 1600w, img/pirates-2560.avif 2560w" sizes="100vw">
+		<img src="img/pirates.webp" width="1600" height="900" loading="lazy" alt="A ghost ship glowing green fires its cannons at night">
+	</picture>
+	<figcaption>…&nbsp;come the pirates</figcaption>
+</figure>
+
+<section class="install" id="install">
+	<h2>How to install</h2>
+	<div class="ways">
+		<div>
+			<h3>Windows</h3>
+			<p>You need Windows 10 or 11, 8 GB of memory and a graphics card with 3 GB.</p>
+			<ol>
+				<li>Download the zip file, right-click it and choose <b>Extract All</b>.</li>
+				<li>Open <b>ArtOfWind.exe</b> in the new folder.</li>
+				<li>The game is not signed, so Windows says it <b>protected your PC</b>. Choose <b>More info</b>, then <b>Run anyway</b>.</li>
+			</ol>
+			<p>The first start can take a minute, later ones about ten seconds.</p>
+			<a class="button" href="https://github.com/DorukTaneli/artofwind-website/releases/latest/download/ArtOfWind-Windows.zip">Download for Windows <small>850 MB</small></a>
+			<details>
+				<summary>There is no “Run anyway”</summary>
+				<p>Then Smart App Control is on. It cannot make an exception for one program, so the game only runs if you switch it off in Windows Security, for all programs.</p>
+			</details>
+		</div>
+		<div>
+			<h3>Mac</h3>
+			<p>You need a Mac with an Apple chip, macOS 13 or newer and 8 GB of memory. Tried on a MacBook Air M2.</p>
+			<ol>
+				<li>Download the zip file, open it and move <b>Art of Wind</b> to your Applications folder.</li>
+				<li>Open the game. It is not registered with Apple, so the Mac says it <b>cannot check it</b>. Choose <b>Done</b>.</li>
+				<li>Within an hour, open System Settings, then <b>Privacy &amp; Security</b>. Scroll down, choose <b>Open Anyway</b> and enter your password.</li>
+			</ol>
+			<p>The first start takes about a minute and a half, later ones about ten seconds.</p>
+			<a class="button" href="https://github.com/DorukTaneli/artofwind-website/releases/latest/download/ArtOfWind-macOS.zip">Download for Mac <small>860 MB</small></a>
+			<details>
+				<summary>My Mac has an Intel chip</summary>
+				<p>The game is built for it too, from macOS 12 on, but nobody has tried it yet. If you do, please write and tell me how it went.</p>
+			</details>
+		</div>
+		<div>
+			<h3>Android</h3>
+			<p>Tried on a Galaxy S25+ and on a Galaxy Tab S5e from 2019. The game picks the picture quality that suits your device.</p>
+			<ol>
+				<li>Download the app on the phone or tablet and open the file.</li>
+				<li>Android asks whether your browser may install apps. Allow it in the settings, then go back.</li>
+				<li>If Play Protect wants to scan the app, let it. Then choose <b>Install</b>.</li>
+			</ol>
+			<p>On a Samsung, <b>Auto Blocker</b> has to be off while you install. It is in the settings, under Security and privacy.</p>
+			<a class="button" href="https://github.com/DorukTaneli/artofwind-website/releases/latest/download/ArtOfWind.apk">Download for Android <small>970 MB</small></a>
+			<details>
+				<summary>Android refuses the app</summary>
+				<p>Google is starting to block apps whose makers have not registered with Google, in all countries from 2027. You can still allow such apps in the developer options, once for all of them. It takes a restart and a wait of one day. <a href="https://developer.android.com/developer-verification/guides/faq">Google explains the steps</a>.</p>
+			</details>
+		</div>
+	</div>
+</section>
+</main>
+
+<footer>
+	<figure class="dawn">
+		<picture>
+			<source media="(max-width: 700px)" type="image/avif" srcset="img/dawn-tall.avif">
+			<source type="image/avif" srcset="img/dawn-1600.avif 1600w, img/dawn-2880.avif 2880w" sizes="100vw">
+			<img src="img/dawn.webp" width="1600" height="900" loading="lazy" alt="First light: one small sail on still water, and not far from it a pirate ship">
+		</picture>
+		<figcaption>A sailing game. Mostly.</figcaption>
+	</figure>
+	<div class="end">
+		<p class="by">Made by Doruk Taneli</p>
+		<p><a href="mailto:artofwindgame@gmail.com">artofwindgame@gmail.com</a></p>
+		<div class="credits">
+			<h2>The bay is built from open data</h2>
+			<ul>
+				<li>Land and town: © OpenStreetMap contributors, <a href="https://www.openstreetmap.org/copyright">openstreetmap.org/copyright</a>, available under the <a href="https://opendatacommons.org/licenses/odbl/">Open Database License</a>. Buildings also from the Overture Maps Foundation, ODbL.</li>
+				<li>Heights: produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.</li>
+				<li>Colours of land and sea floor: contains modified Copernicus Sentinel data 2024–2026.</li>
+				<li>Land cover: © ESA WorldCover project / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
+				<li>Depths, adapted: This data product was created by EMODnet (<a href="https://emodnet.ec.europa.eu/en/">emodnet.ec.europa.eu/en</a>), and is owned by the EU and licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0) license.</li>
+				<li>Night sky: Yale Bright Star Catalogue; <a href="https://svs.gsfc.nasa.gov/4851">Deep Star Maps 2020</a>, NASA/Goddard Space Flight Center Scientific Visualization Studio, Gaia DR2: ESA/Gaia/DPAC; <a href="https://svs.gsfc.nasa.gov/4720">CGI Moon Kit</a>, NASA’s Scientific Visualization Studio.</li>
+				<li>Typefaces: Newsreader and IBM Plex Sans Condensed, <a href="https://openfontlicense.org">SIL Open Font License</a>. Made with <a href="https://godotengine.org">Godot Engine</a>.</li>
+			</ul>
+			<p>The full list, with sounds and people, is in the game.</p>
+		</div>
+	</div>
+</footer>
+
+</body>
+</html>
