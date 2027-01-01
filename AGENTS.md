@@ -23,6 +23,7 @@ The page repeats facts of the game. Whoever changes one of them, here or there, 
 - **What a computer or phone needs**, the devices it was tried on, the steps to install it, how long the first start takes.
 - **Name, description, contact address**, and the credits, in the exact words of the game's `CREDITS.md`.
 - **Pictures:** the game's repository takes them and makes `img/` (`tools/site/shoot.sh`, then `web.py`). When boats, sea or town look different, take them again. Never change `img/` by hand.
+- **Logo:** `favicon.ico`, `icon.png` and `apple-touch-icon.png` are the icon of the game, made by `tools/icon/icon.py site` there. Never change one alone.
 - **Releases:** every release here holds all three files, also those that are not new, because `releases/latest` only looks into the newest one. See below.
 
 ## A new version of the game
